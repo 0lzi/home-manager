@@ -24,6 +24,7 @@
     k9s
     trufflehog
     yubikey-manager
+    awscli2
 # Hashicorp type things
     terraform
     opentofu
